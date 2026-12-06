@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "processo": 2,
-  "gerado_em": "2026-12-05T09:11:42-03:00",
+  "gerado_em": "2026-12-06T09:10:21-03:00",
   "analise": {
     "autor": "Vinícius Benedetti",
     "apoio_ia": true
   },
-  "resumo": "Uma oferta atende hoje ao critério de compra: o PlayStation 5 com leitor de discos 1TB e Astro's Playroom (KaBuM 1049973), vendido e entregue pela KaBuM, a R$ 4.742,07 no Pix (-7,0% em relação ao preço sugerido pela Sony), lido na página do produto em 05/12/2026 às 09:08. As edições digitais com Astro Bot e Gran Turismo 7 (934760 e 989702) voltaram de R$ 4.364,03 para R$ 4.461,03 no Pix e passaram para sem base; o PS5 Slim Digital da KaBuM (1050570) voltou ao estoque a R$ 4.370,07, 5,0% abaixo do sugerido, pouco menos que o mínimo exigido. Notebooks e tablets com referência seguem acima dela.",
+  "resumo": "Nenhuma oferta atende hoje ao critério de compra. O PlayStation 5 com leitor de discos 1TB e Astro's Playroom (KaBuM 1049973), recomendado em 05/12/2026 a R$ 4.742,07 no Pix, aparece sem estoque na página do produto em 06/12/2026 às 09:08 e foi marcado como encerrado. O PS5 Slim Digital da KaBuM (1050570) segue a R$ 4.370,07 no Pix, 5,0% abaixo do sugerido pela Sony, pouco menos que o mínimo exigido; notebooks e tablets com referência seguem acima dela, com os mesmos preços de 05/12/2026.",
   "categorias": [
     {
       "id": "notebooks",
@@ -42,17 +42,13 @@
       "url_produto": "https://www.kabum.com.br/produto/1049973/console-playstation-5-sony-ssd-1tb-leitor-de-discos-controle-dualsense-astro-s-playroom-branco-1000049892",
       "url_loja": "https://www.kabum.com.br/",
       "afiliado": false,
-      "status": "ok",
+      "status": "encerrada",
       "preco": {
         "valor": "4742.07",
         "condicao": "no Pix"
       },
-      "parcelamento": {
-        "quantidade": 10,
-        "valor": "509.90",
-        "juros": false
-      },
-      "checado_em": "2026-12-05T09:08:51-03:00",
+      "parcelamento": null,
+      "checado_em": "2026-12-06T09:08:22-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -65,11 +61,7 @@
         "valor": "5099.90"
       },
       "variacao": "-7,0% em relação ao preço sugerido Sony",
-      "veredito": {
-        "tipo": "comprar",
-        "motivo": "Preço 7,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
-      }
+      "veredito": null
     },
     {
       "id": "ps5-slim-disco-1tb-astro-bot-gt7-casas-bahia",
@@ -95,8 +87,8 @@
         "valor": "414.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:10:00-03:00",
-      "checado_via": "resumo de busca restrita a casasbahia.com.br, lido entre 09:09 e 09:10 (página não aberta)",
+      "checado_em": "2026-12-06T09:09:00-03:00",
+      "checado_via": "resumo de busca restrita a casasbahia.com.br, lido entre 09:08 e 09:09 (página não aberta)",
       "referencia": {
         "rotulo": "Preço sugerido Sony (disco)",
         "valor": "5099.90"
@@ -104,8 +96,8 @@
       "variacao": "-23,5% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 23,5% abaixo do sugerido pela Sony, lido só no resumo de busca, que mostra o vendedor Game Play Fulfillment (fonte não verificada) e entrega pela Casas Bahia. Sem a página aberta (a loja recusa o acesso), não há base para recomendar; mesmo preço lido em 04/12/2026.",
-        "base": "Casas Bahia (resumo de busca), 05/12/2026 09:10; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 23,5% abaixo do sugerido pela Sony, lido só no resumo de busca, que mostra o vendedor Game Play Fulfillment (fonte não verificada) e entrega pela Casas Bahia. Sem a página aberta (a loja recusa o acesso), não há base para recomendar; mesmo preço lido em 05/12/2026.",
+        "base": "Casas Bahia (resumo de busca), 06/12/2026 09:09; preço sugerido Sony, 26/10/2026"
       },
       "como_chegar": [
         {
@@ -138,7 +130,7 @@
         "valor": "469.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:54-03:00",
+      "checado_em": "2026-12-06T09:08:22-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -153,8 +145,8 @@
       "variacao": "-5,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 5,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 01/12/2026. A diferença, de R$ 229,83, fica pouco abaixo dos 5% exigidos (R$ 230,00), sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 5,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 05/12/2026. A diferença, de R$ 229,83, fica pouco abaixo dos 5% exigidos (R$ 230,00), sem base para recomendar a compra.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -181,7 +173,7 @@
         "valor": "459.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:50-03:00",
+      "checado_em": "2026-12-06T09:08:23-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -196,8 +188,8 @@
       "variacao": "-3,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; em 04/12/2026 o preço lido era R$ 4.364,03. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 05/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -224,7 +216,7 @@
         "valor": "459.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:51-03:00",
+      "checado_em": "2026-12-06T09:08:23-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -239,8 +231,8 @@
       "variacao": "-3,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; em 04/12/2026 o preço lido era R$ 4.364,03. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 05/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -267,7 +259,7 @@
         "valor": "459.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:52-03:00",
+      "checado_em": "2026-12-06T09:08:24-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -282,51 +274,8 @@
       "variacao": "-3,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
-      }
-    },
-    {
-      "id": "ps5-slim-digital-825gb-magalu-kabum",
-      "categoria": "ps5",
-      "nome": "PlayStation 5 Slim Digital Edition 825GB",
-      "especificacoes": "Console sem leitor de disco, SSD de 825GB, branco",
-      "codigo_modelo": null,
-      "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/939944/large/Console-Playstation-5-Slim-Digital-Edition-825GB-USB-HDMI-Branco_1772549611.png",
-      "loja": "KaBuM",
-      "vendedor": "Magalu",
-      "fonte_verificada": false,
-      "evidencia": "pagina_produto",
-      "url_produto": "https://www.kabum.com.br/produto/1050570",
-      "url_loja": "https://www.kabum.com.br/",
-      "afiliado": false,
-      "status": "ok",
-      "preco": {
-        "valor": "4556.07",
-        "condicao": "no Pix"
-      },
-      "parcelamento": {
-        "quantidade": 10,
-        "valor": "489.90",
-        "juros": false
-      },
-      "checado_em": "2026-12-05T09:08:52-03:00",
-      "checado_via": "página do produto na KaBuM",
-      "como_chegar": [
-        {
-          "rotulo": "Por código KaBuM",
-          "texto": "939944"
-        }
-      ],
-      "referencia": {
-        "rotulo": "Preço sugerido Sony (digital)",
-        "valor": "4599.90"
-      },
-      "variacao": "-1,0% em relação ao preço sugerido Sony",
-      "veredito": {
-        "tipo": "sem_base",
-        "motivo": "Preço 1,0% abaixo do sugerido pela Sony, vendido por Magalu (fonte não verificada pela regra atual), em estoque; em 21/11/2026 o preço lido era R$ 4.509,57. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -353,7 +302,7 @@
         "valor": "509.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:53-03:00",
+      "checado_em": "2026-12-06T09:08:25-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -368,9 +317,52 @@
       "variacao": "-0,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço R$ 0,90 abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; em 04/12/2026 o preço lido era R$ 4.999,00. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 05/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço R$ 0,90 abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 05/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
+    },
+    {
+      "id": "ps5-pro-2tb-kabum",
+      "categoria": "ps5",
+      "nome": "PlayStation 5 Pro 2TB",
+      "especificacoes": "Console PS5 Pro, SSD de 2TB, controle DualSense, sem leitor de discos",
+      "codigo_modelo": "1000046552",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/636960/console-playstation-5-pro-sony-ssd-2tb-controle-sem-fio-dualsense-branco-1000046552_1727095996_g.jpg",
+      "loja": "KaBuM",
+      "vendedor": "KaBuM",
+      "fonte_verificada": true,
+      "evidencia": "pagina_produto",
+      "url_produto": "https://www.kabum.com.br/produto/636960/console-playstation-5-pro-sony-ssd-2tb-com-controle-sem-fio-dualsense-branco-1000046552",
+      "url_loja": "https://www.kabum.com.br/",
+      "afiliado": false,
+      "status": "ok",
+      "preco": {
+        "valor": "7999.00",
+        "condicao": "no Pix"
+      },
+      "parcelamento": {
+        "quantidade": 10,
+        "valor": "799.90",
+        "juros": false
+      },
+      "checado_em": "2026-12-06T09:08:25-03:00",
+      "checado_via": "página do produto na KaBuM",
+      "referencia": {
+        "rotulo": "Preço sugerido Sony (Pro)",
+        "valor": "7499.90"
+      },
+      "variacao": "+6,7% em relação ao preço sugerido Sony",
+      "veredito": {
+        "tipo": "esperar",
+        "motivo": "Preço 6,7% acima do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 05/12/2026, quando ficou fora da lista pelo limite. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+      },
+      "como_chegar": [
+        {
+          "rotulo": "Por código KaBuM",
+          "texto": "636960"
+        }
+      ]
     },
     {
       "id": "lenovo-ideapad-slim-3i-core-3-100u-83nu0000br-kabum",
@@ -396,7 +388,7 @@
         "valor": "359.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:55-03:00",
+      "checado_em": "2026-12-06T09:08:26-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -411,8 +403,8 @@
       "variacao": "+21,9% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -435,7 +427,7 @@
         "condicao": "no Pix"
       },
       "parcelamento": null,
-      "checado_em": "2026-12-05T09:09:27-03:00",
+      "checado_em": "2026-12-06T09:08:53-03:00",
       "checado_via": "página do produto na Fast Shop",
       "referencia": {
         "rotulo": "Menor preço conhecido do i3-1315U (Amazon, dez/2025)",
@@ -444,8 +436,8 @@
       "variacao": "+21,9% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido e entregue por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "Fast Shop, 05/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido e entregue por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "Fast Shop, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       },
       "como_chegar": [
         {
@@ -482,7 +474,7 @@
         "valor": "399.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:00-03:00",
+      "checado_em": "2026-12-06T09:08:26-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -501,8 +493,8 @@
       "variacao": "+30,8% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 30,8% acima do menor preço conhecido do i3-1315U, vendido por Loja Asus, loja oficial da marca, em estoque; oferta incluída nesta execução. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 30,8% acima do menor preço conhecido do i3-1315U, vendido por Loja Asus, loja oficial da marca, em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -529,7 +521,7 @@
         "valor": "369.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:56-03:00",
+      "checado_em": "2026-12-06T09:08:27-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -544,8 +536,8 @@
       "variacao": "+35,3% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 35,3% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 35,3% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -572,7 +564,7 @@
         "valor": "379.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:56-03:00",
+      "checado_em": "2026-12-06T09:08:27-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -587,8 +579,8 @@
       "variacao": "+38,9% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 38,9% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 38,9% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -615,7 +607,7 @@
         "valor": "429.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:57-03:00",
+      "checado_em": "2026-12-06T09:08:27-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -634,8 +626,8 @@
       "variacao": "+45,6% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 45,6% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 45,6% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -662,7 +654,7 @@
         "valor": "379.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:58-03:00",
+      "checado_em": "2026-12-06T09:08:28-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -681,8 +673,8 @@
       "variacao": "+46,2% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 46,2% acima do menor preço conhecido do i3-1315U, vendido por ESHOP (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 46,2% acima do menor preço conhecido do i3-1315U, vendido por ESHOP (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -709,7 +701,7 @@
         "valor": "399.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:08:59-03:00",
+      "checado_em": "2026-12-06T09:08:29-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -728,8 +720,8 @@
       "variacao": "+46,2% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 46,2% acima do menor preço conhecido do i3-1315U, vendido por LOGIN INFORMATICA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 46,2% acima do menor preço conhecido do i3-1315U, vendido por LOGIN INFORMATICA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -756,7 +748,7 @@
         "valor": "186.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:04-03:00",
+      "checado_em": "2026-12-06T09:08:34-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -768,8 +760,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por MM SANTOS DO BRASIL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por MM SANTOS DO BRASIL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -796,7 +788,7 @@
         "valor": "199.80",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:08-03:00",
+      "checado_em": "2026-12-06T09:08:35-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -811,8 +803,8 @@
       "variacao": "+74,2% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 74,2% acima do menor preço conhecido do Redmi Pad 2 no Mercado Livre, vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; em 04/12/2026 o preço lido era R$ 2.099,00. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:09; menor preço conhecido do Redmi Pad 2, Mercado Livre, 26/10/2026"
+        "motivo": "Preço 74,2% acima do menor preço conhecido do Redmi Pad 2 no Mercado Livre, vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do Redmi Pad 2, Mercado Livre, 26/10/2026"
       }
     },
     {
@@ -839,7 +831,7 @@
         "valor": "203.00",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:08-03:00",
+      "checado_em": "2026-12-06T09:08:36-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -854,8 +846,8 @@
       "variacao": "+77,0% em relação ao menor preço conhecido",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 77,0% acima do menor preço conhecido do Redmi Pad 2 no Mercado Livre, vendido por AV ELETRONICOS E ACESSORIOS LTDA (fonte não verificada pela regra atual), em estoque; em 04/12/2026 o preço lido era R$ 1.929,00. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 05/12/2026 09:09; menor preço conhecido do Redmi Pad 2, Mercado Livre, 26/10/2026"
+        "motivo": "Preço 77,0% acima do menor preço conhecido do Redmi Pad 2 no Mercado Livre, vendido por AV ELETRONICOS E ACESSORIOS LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 06/12/2026 09:08; menor preço conhecido do Redmi Pad 2, Mercado Livre, 26/10/2026"
       }
     },
     {
@@ -882,7 +874,7 @@
         "valor": "209.80",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:05-03:00",
+      "checado_em": "2026-12-06T09:08:36-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -894,8 +886,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -922,7 +914,7 @@
         "valor": "231.20",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:05-03:00",
+      "checado_em": "2026-12-06T09:08:37-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -934,8 +926,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por AS TECH COMERCIO LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por AS TECH COMERCIO LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -962,7 +954,7 @@
         "valor": "270.89",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:06-03:00",
+      "checado_em": "2026-12-06T09:08:37-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -974,8 +966,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -1002,7 +994,7 @@
         "valor": "234.90",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:07-03:00",
+      "checado_em": "2026-12-06T09:08:38-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -1014,8 +1006,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 04/12/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -1042,7 +1034,7 @@
         "valor": "269.80",
         "juros": false
       },
-      "checado_em": "2026-12-05T09:09:12-03:00",
+      "checado_em": "2026-12-06T09:08:39-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -1054,8 +1046,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 30/11/2026.",
-        "base": "KaBuM, 05/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 05/12/2026.",
+        "base": "KaBuM, 06/12/2026 09:08; sem referência de mercado"
       }
     }
   ],
@@ -1071,18 +1063,18 @@
       "Pelando"
     ],
     "notas": [
-      "Funcionou: a KaBuM abriu pelo terminal (17 listagens de busca às 09:08 e 45 leituras de página de produto entre 09:07 e 09:09, com preço no Pix, parcelamento, estoque e vendedor) e a Fast Shop abriu a página 155124 às 09:09, com o mesmo preço de 04/12/2026.",
+      "Funcionou: a KaBuM abriu pelo terminal (21 listagens de busca às 09:08 e 41 páginas de produto entre 09:08 e 09:09, com preço no Pix, parcelamento, estoque e vendedor) e a Fast Shop abriu a página 155124 às 09:08, com o mesmo preço de 05/12/2026.",
       "Falhou: Magalu e Casas Bahia recusaram a ferramenta de páginas e o curl (403); Americanas, Extra e a loja Samsung não responderam (endereço fora da rede liberada); Promobit e Pelando não trouxeram oferta datada de dezembro de 2026; os resumos de Amazon, Mercado Livre e Magalu vieram sem vendedor ou sem data e ficaram só como pistas.",
-      "Mudanças no PS5 desde 04/12/2026: as edições digitais 934760 e 989702 subiram de R$ 4.364,03 para R$ 4.461,03 no Pix e passaram de comprar para sem base; o pacote com leitor de discos 934759 subiu de R$ 4.999,00 para R$ 5.099,00; voltaram à lista o PS5 Slim Digital da KaBuM (1050570, R$ 4.370,07) e o vendido por Magalu na KaBuM (939944, R$ 4.556,07); o PS5 Pro 2TB (636960, R$ 7.999,00, sem mudança) saiu pelo limite de 8 ofertas por categoria.",
-      "Notebooks e tablets: entrou o Asus Vivobook 15 X1504MA-BQ371W com Core 3 304 (1088300, Loja Asus, R$ 3.399,15); o Galaxy Book4 Core 3 (1078509, sem mudança) saiu pelo limite; o Redmi Pad 2 1031596 passou a ser vendido por TOP-CELL e caiu de R$ 2.099,00 para R$ 1.998,00; o Redmi Pad 2 1092113 subiu de R$ 1.929,00 para R$ 2.030,00; o Idea Tab Plus com capa e caneta (955929) ficou sem estoque e entrou o Redmi Pad Pro (613948, R$ 2.509,14).",
+      "Mudanças no PS5 desde 05/12/2026: o PS5 com leitor de discos e Astro's Playroom (1049973), único comprar de ontem, ficou sem estoque e aparece como encerrado; o PS5 Slim Digital 939944 ficou sem estoque e mudou de vendedor (de Magalu para VOZAO GAMES) e saiu da lista; o PS5 Pro 2TB (636960, R$ 7.999,00) voltou à lista na vaga aberta.",
+      "Notebooks e tablets: os 16 itens publicados mantiveram preço, vendedor e estoque de 05/12/2026; a Fast Shop também.",
       "O preço da Casas Bahia vem de resumo de busca sem data de captura; a cobertura mínima não foi atingida em Magalu e Casas Bahia por bloqueio de acesso."
     ],
     "metricas": {
-      "inicio": "2026-12-05T09:07:23-03:00",
-      "fim": "2026-12-05T09:11:42-03:00",
-      "buscas": 35,
+      "inicio": "2026-12-06T09:07:10-03:00",
+      "fim": "2026-12-06T09:10:21-03:00",
+      "buscas": 33,
       "paginas_abertas": 65,
-      "candidatos": 48,
+      "candidatos": 33,
       "publicadas": 24,
       "por_evidencia": {
         "pagina_produto": 23,
@@ -1090,7 +1082,7 @@
         "busca_loja": 1,
         "agregador": 0
       },
-      "fonte_verificada": 10,
+      "fonte_verificada": 11,
       "acesso": {
         "kabum.com.br": "ok",
         "fastshop.com.br": "ok",
