@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "processo": 2,
-  "gerado_em": "2026-12-08T09:13:58-03:00",
+  "gerado_em": "2026-12-09T09:11:12-03:00",
   "analise": {
     "autor": "Vinícius Benedetti",
     "apoio_ia": true
   },
-  "resumo": "Nenhuma oferta atende hoje ao critério de compra. Na KaBuM, os pacotes PS5 Digital com Astro Bot e Gran Turismo 7 vendidos pela própria loja (989702 e 934760) estão a R$ 4.461,03 no Pix em 08/12/2026 às 09:09, 3,0% abaixo do preço sugerido pela Sony, dentro da faixa sem base. Nos notebooks, o Acer Aspire Go 15 NX.JGFAL.005, item acompanhado, voltou à Fast Shop a R$ 3.316,32 no Pix, vendido por Negociun (fonte não verificada), 27,6% acima da referência.",
+  "resumo": "Nenhuma oferta atende hoje ao critério de compra. Na KaBuM, o PS5 Slim Edição Digital com Astro's Playroom (1050570) voltou ao estoque a R$ 4.370,07 no Pix, vendido pela própria loja, 4,99% abaixo do preço sugerido pela Sony, pouco menos que o desconto mínimo de 5%; os pacotes PS5 Digital com Astro Bot e Gran Turismo 7 seguem a R$ 4.461,03. Nos notebooks, o Acer Aspire Go 15 (953007) caiu para R$ 3.419,10 no Pix, ainda 31,6% acima da referência.",
   "categorias": [
     {
       "id": "notebooks",
@@ -52,7 +52,7 @@
         "valor": "459.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:22-03:00",
+      "checado_em": "2026-12-09T09:08:33-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -67,8 +67,8 @@
       "variacao": "-3,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; em 07/12/2026 o preço era R$ 4.599,00. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 08/12/2026 09:09; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 08/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 09/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -95,7 +95,7 @@
         "valor": "459.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:22-03:00",
+      "checado_em": "2026-12-09T09:08:34-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -110,8 +110,8 @@
       "variacao": "-3,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; em 07/12/2026 o preço era R$ 5.099,00. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 08/12/2026 09:09; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 3,0% abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 08/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 09/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -138,7 +138,7 @@
         "valor": "509.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:23-03:00",
+      "checado_em": "2026-12-09T09:08:34-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -153,8 +153,8 @@
       "variacao": "-0,0% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Preço R$ 0,90 abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 07/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
-        "base": "KaBuM, 08/12/2026 09:09; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço R$ 0,90 abaixo do sugerido pela Sony, vendido e entregue pela KaBuM, em estoque; mesmo preço lido em 08/12/2026. A diferença fica dentro da faixa de 5% da referência, sem base para recomendar a compra.",
+        "base": "KaBuM, 09/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -181,7 +181,7 @@
         "valor": "722.19",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:23-03:00",
+      "checado_em": "2026-12-09T09:08:35-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -196,8 +196,8 @@
       "variacao": "+41,3% em relação ao preço sugerido Sony",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 41,3% acima do sugerido pela Sony, vendido por WEBCONTINENTAL MARKETPLACE (fonte não verificada pela regra atual), em estoque; em 07/12/2026 o anúncio era vendido por Magalu a R$ 4.461,03. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; preço sugerido Sony, 26/10/2026"
+        "motivo": "Preço 41,3% acima do sugerido pela Sony, vendido por WEBCONTINENTAL MARKETPLACE (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; preço sugerido Sony, 26/10/2026"
       }
     },
     {
@@ -220,8 +220,8 @@
         "condicao": "no Pix"
       },
       "parcelamento": null,
-      "checado_em": "2026-12-08T09:11:00-03:00",
-      "checado_via": "resumo de busca restrita a casasbahia.com.br, lido às 09:11 (página não aberta; vendedor do relatório de 06/12/2026)",
+      "checado_em": "2026-12-09T09:10:00-03:00",
+      "checado_via": "resumo de busca restrita a casasbahia.com.br, lido entre 09:09 e 09:10 (página não aberta; vendedor do relatório de 06/12/2026)",
       "referencia": {
         "rotulo": "Preço sugerido Sony (disco)",
         "valor": "5099.90"
@@ -230,7 +230,7 @@
       "veredito": {
         "tipo": "sem_base",
         "motivo": "Preço 23,5% abaixo do sugerido pela Sony, lido só no resumo de busca, sem data de captura; o vendedor registrado em 06/12/2026 é Game Play Fulfillment (fonte não verificada). Sem a página aberta (a loja recusa o acesso), não há base para recomendar.",
-        "base": "Casas Bahia (resumo de busca), 08/12/2026 09:11; preço sugerido Sony, 26/10/2026"
+        "base": "Casas Bahia (resumo de busca), 09/12/2026 09:10; preço sugerido Sony, 26/10/2026"
       },
       "como_chegar": [
         {
@@ -259,7 +259,7 @@
         "condicao": "no Pix"
       },
       "parcelamento": null,
-      "checado_em": "2026-12-08T09:09:20-03:00",
+      "checado_em": "2026-12-09T09:08:35-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -288,13 +288,17 @@
       "url_produto": "https://www.kabum.com.br/produto/1050570/console-sony-playstation-5-edicao-digital-slim-ssd-825gb-controle-dualsense-astro-s-playroom-branco-cfi-2114b",
       "url_loja": "https://www.kabum.com.br/",
       "afiliado": false,
-      "status": "encerrada",
+      "status": "ok",
       "preco": {
         "valor": "4370.07",
         "condicao": "no Pix"
       },
-      "parcelamento": null,
-      "checado_em": "2026-12-08T09:09:21-03:00",
+      "parcelamento": {
+        "quantidade": 10,
+        "valor": "469.90",
+        "juros": false
+      },
+      "checado_em": "2026-12-09T09:08:36-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -307,7 +311,11 @@
         "valor": "4599.90"
       },
       "variacao": "-5,0% em relação ao preço sugerido Sony",
-      "veredito": null
+      "veredito": {
+        "tipo": "sem_base",
+        "motivo": "Voltou ao estoque, vendido e entregue pela KaBuM, a R$ 229,83 abaixo do sugerido pela Sony (4,99%), pouco menos que o desconto mínimo de 5% exigido para recomendar a compra; mesmo preço lido em 08/12/2026, quando estava sem estoque.",
+        "base": "KaBuM, 09/12/2026 09:08; preço sugerido Sony, 26/10/2026"
+      }
     },
     {
       "id": "ps5-pro-2tb-kabum",
@@ -329,7 +337,7 @@
         "condicao": "no Pix"
       },
       "parcelamento": null,
-      "checado_em": "2026-12-08T09:09:23-03:00",
+      "checado_em": "2026-12-09T09:08:36-03:00",
       "checado_via": "página do produto na KaBuM",
       "referencia": {
         "rotulo": "Preço sugerido Sony (Pro)",
@@ -368,7 +376,7 @@
         "valor": "359.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:25-03:00",
+      "checado_em": "2026-12-09T09:08:38-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -383,8 +391,8 @@
       "variacao": "+21,9% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -407,7 +415,7 @@
         "condicao": "no Pix"
       },
       "parcelamento": null,
-      "checado_em": "2026-12-08T09:10:12-03:00",
+      "checado_em": "2026-12-09T09:09:07-03:00",
       "checado_via": "página do produto na Fast Shop",
       "referencia": {
         "rotulo": "Menor preço conhecido do i3-1315U (Amazon, dez/2025)",
@@ -416,8 +424,8 @@
       "variacao": "+21,9% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "Fast Shop, 08/12/2026 09:10; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 21,9% acima do menor preço conhecido do i3-1315U, vendido por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "Fast Shop, 09/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       },
       "como_chegar": [
         {
@@ -454,7 +462,7 @@
         "valor": "423.00",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:10:45-03:00",
+      "checado_em": "2026-12-09T09:09:09-03:00",
       "checado_via": "página do produto na Fast Shop",
       "como_chegar": [
         {
@@ -473,8 +481,8 @@
       "variacao": "+27,6% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 27,6% acima do menor preço conhecido do i3-1315U, vendido por Negociun na Fast Shop (fonte não verificada pela regra atual), em estoque; primeira leitura nesta loja (em 07/12/2026 a página devolveu erro 404). Acima da referência, o preço tende a não compensar agora.",
-        "base": "Fast Shop, 08/12/2026 09:10; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 27,6% acima do menor preço conhecido do i3-1315U, vendido por Negociun na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "Fast Shop, 09/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -501,7 +509,7 @@
         "valor": "399.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:26-03:00",
+      "checado_em": "2026-12-09T09:08:39-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -520,8 +528,8 @@
       "variacao": "+30,8% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 30,8% acima do menor preço conhecido do i3-1315U, vendido por Loja Asus, loja oficial da marca, em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 30,8% acima do menor preço conhecido do i3-1315U, vendido por Loja Asus, loja oficial da marca, em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -552,7 +560,7 @@
         "valor": "3509.10",
         "condicao": "no Pix"
       },
-      "checado_em": "2026-12-08T09:09:31-03:00",
+      "checado_em": "2026-12-09T09:08:39-03:00",
       "checado_via": "página do produto na KaBuM",
       "status": "ok",
       "parcelamento": {
@@ -567,8 +575,8 @@
       "variacao": "+35,1% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 35,1% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; primeira leitura nesta execução. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 35,1% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -595,7 +603,7 @@
         "valor": "369.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:27-03:00",
+      "checado_em": "2026-12-09T09:08:40-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -610,8 +618,8 @@
       "variacao": "+35,3% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 35,3% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 35,3% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -630,7 +638,7 @@
       "afiliado": false,
       "status": "ok",
       "preco": {
-        "valor": "3609.05",
+        "valor": "3419.10",
         "condicao": "no Pix"
       },
       "parcelamento": {
@@ -638,7 +646,7 @@
         "valor": "379.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:27-03:00",
+      "checado_em": "2026-12-09T09:08:41-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -650,11 +658,11 @@
         "rotulo": "Menor preço conhecido do i3-1315U (Amazon, dez/2025)",
         "valor": "2598.00"
       },
-      "variacao": "+38,9% em relação ao menor preço conhecido do i3-1315U",
+      "variacao": "+31,6% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 38,9% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; em 07/12/2026 o preço era R$ 3.704,05. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 31,6% acima do menor preço conhecido do i3-1315U, vendido por Magalu (fonte não verificada pela regra atual), em estoque; em 08/12/2026 o preço era R$ 3.609,05. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -681,7 +689,7 @@
         "valor": "429.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:28-03:00",
+      "checado_em": "2026-12-09T09:08:42-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -700,8 +708,8 @@
       "variacao": "+45,6% em relação ao menor preço conhecido do i3-1315U",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 45,6% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido do i3-1315U, Amazon, dez/2025"
+        "motivo": "Preço 45,6% acima do menor preço conhecido do i3-1315U, vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido do i3-1315U, Amazon, dez/2025"
       }
     },
     {
@@ -740,7 +748,7 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026.",
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Em 09/12/2026 a página da Fast Shop devolveu erro 404 e o produto não apareceu na busca da loja; vale o último preço lido, em 08/12/2026, sem confirmação de estoque.",
         "base": "Fast Shop, 08/12/2026 09:10; sem referência de mercado"
       }
     },
@@ -768,7 +776,7 @@
         "valor": "293.62",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:10:14-03:00",
+      "checado_em": "2026-12-09T09:09:09-03:00",
       "checado_via": "página do produto na Fast Shop",
       "como_chegar": [
         {
@@ -780,8 +788,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026.",
-        "base": "Fast Shop, 08/12/2026 09:10; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por Lenovo Brasil na Fast Shop (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026.",
+        "base": "Fast Shop, 09/12/2026 09:09; sem referência de mercado"
       }
     },
     {
@@ -808,7 +816,7 @@
         "valor": "203.00",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:35-03:00",
+      "checado_em": "2026-12-09T09:08:48-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -823,8 +831,8 @@
       "variacao": "+77,0% em relação ao menor preço conhecido do Redmi Pad 2",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 77,0% acima do menor preço conhecido do Redmi Pad 2 8GB/256GB, vendido por AV ELETRONICOS E ACESSORIOS LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido, Mercado Livre, 26/10/2026"
+        "motivo": "Preço 77,0% acima do menor preço conhecido do Redmi Pad 2 8GB/256GB, vendido por AV ELETRONICOS E ACESSORIOS LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026. Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido, Mercado Livre, 26/10/2026"
       }
     },
     {
@@ -851,7 +859,7 @@
         "valor": "209.80",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:35-03:00",
+      "checado_em": "2026-12-09T09:08:50-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -863,48 +871,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026.",
-        "base": "KaBuM, 08/12/2026 09:09; sem referência de mercado"
-      }
-    },
-    {
-      "id": "xiaomi-redmi-pad-se-8gb-256gb-graphite-gray-top-cell-kabum",
-      "categoria": "tablets",
-      "nome": "Xiaomi Redmi Pad SE, 8GB, 256GB, 11\", Graphite Gray (KaBuM 874505)",
-      "especificacoes": "8GB de RAM, 256GB de armazenamento, tela de 11\", Android",
-      "codigo_modelo": null,
-      "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/874505/large/Tablet-Xiaomi-Redmi-Pad-Se-256gb-8GB-Ram-Graphite-Gray_1790965742.jpg",
-      "loja": "KaBuM",
-      "url_produto": "https://www.kabum.com.br/produto/874505/tablet-xiaomi-redmi-pad-se-256gb-8gb-ram-graphite-gray",
-      "url_loja": "https://www.kabum.com.br/",
-      "afiliado": false,
-      "como_chegar": [
-        {
-          "rotulo": "Por código KaBuM",
-          "texto": "874505"
-        }
-      ],
-      "vendedor": "TOP-CELL",
-      "fonte_verificada": false,
-      "evidencia": "pagina_produto",
-      "preco": {
-        "valor": "2098.00",
-        "condicao": "no Pix"
-      },
-      "checado_em": "2026-12-08T09:09:41-03:00",
-      "checado_via": "página do produto na KaBuM",
-      "status": "ok",
-      "parcelamento": {
-        "quantidade": 10,
-        "valor": "209.80",
-        "juros": false
-      },
-      "referencia": null,
-      "variacao": null,
-      "veredito": {
-        "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; primeira leitura nesta execução.",
-        "base": "KaBuM, 08/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por TOP-CELL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026.",
+        "base": "KaBuM, 09/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -931,7 +899,7 @@
         "valor": "209.90",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:34-03:00",
+      "checado_em": "2026-12-09T09:08:49-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -946,8 +914,8 @@
       "variacao": "+83,0% em relação ao menor preço conhecido do Redmi Pad 2",
       "veredito": {
         "tipo": "esperar",
-        "motivo": "Preço 83,0% acima do menor preço conhecido do Redmi Pad 2 8GB/256GB, vendido por MM SANTOS DO BRASIL (fonte não verificada pela regra atual), em estoque; em 07/12/2026 o preço era R$ 1.998,00. Acima da referência, o preço tende a não compensar agora.",
-        "base": "KaBuM, 08/12/2026 09:09; menor preço conhecido, Mercado Livre, 26/10/2026"
+        "motivo": "Preço 83,0% acima do menor preço conhecido do Redmi Pad 2 8GB/256GB, vendido por MM SANTOS DO BRASIL (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026 Acima da referência, o preço tende a não compensar agora.",
+        "base": "KaBuM, 09/12/2026 09:08; menor preço conhecido, Mercado Livre, 26/10/2026"
       }
     },
     {
@@ -974,7 +942,7 @@
         "valor": "231.20",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:36-03:00",
+      "checado_em": "2026-12-09T09:08:52-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -986,8 +954,8 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por AS TECH COMERCIO LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 07/12/2026.",
-        "base": "KaBuM, 08/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por AS TECH COMERCIO LTDA (fonte não verificada pela regra atual), em estoque; mesmo preço lido em 08/12/2026.",
+        "base": "KaBuM, 09/12/2026 09:08; sem referência de mercado"
       }
     },
     {
@@ -1014,7 +982,7 @@
         "valor": "270.89",
         "juros": false
       },
-      "checado_em": "2026-12-08T09:09:37-03:00",
+      "checado_em": "2026-12-09T09:08:52-03:00",
       "checado_via": "página do produto na KaBuM",
       "como_chegar": [
         {
@@ -1026,8 +994,48 @@
       "variacao": null,
       "veredito": {
         "tipo": "sem_base",
-        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 07/12/2026.",
-        "base": "KaBuM, 08/12/2026 09:09; sem referência de mercado"
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; mesmo preço lido em 08/12/2026.",
+        "base": "KaBuM, 09/12/2026 09:08; sem referência de mercado"
+      }
+    },
+    {
+      "id": "lenovo-idea-tab-8gb-256gb-caneta-capa-teclado-zafr0953br-kabum",
+      "categoria": "tablets",
+      "nome": "Lenovo Idea Tab, 8GB, 256GB, 11\", com caneta e capa teclado",
+      "especificacoes": "Android 15, 8GB de RAM, 256GB, tela de 11\" 2,5K 90Hz, Wi-Fi, caneta e capa teclado inclusas",
+      "codigo_modelo": "ZAFR0953BR",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1048783/large/Tablet-Lenovo-Idea-Tab-8GB-Ram-256gb-11-2-5k-90hz-Android-15-Wi-fi-Com-Caneta-E-Capa-Teclado-Zafr0953br_1794929925.jpg",
+      "loja": "KaBuM",
+      "vendedor": "LENOVO",
+      "fonte_verificada": true,
+      "evidencia": "pagina_produto",
+      "url_produto": "https://www.kabum.com.br/produto/1048783/tablet-lenovo-idea-tab-8gb-ram-256gb-11-2-5k-90hz-android-15-wi-fi-com-caneta-e-capa-teclado-zafr0953br",
+      "url_loja": "https://www.kabum.com.br/",
+      "afiliado": false,
+      "status": "ok",
+      "preco": {
+        "valor": "2349.00",
+        "condicao": "no Pix"
+      },
+      "parcelamento": {
+        "quantidade": 10,
+        "valor": "234.90",
+        "juros": false
+      },
+      "checado_em": "2026-12-09T09:10:25-03:00",
+      "checado_via": "página do produto na KaBuM",
+      "como_chegar": [
+        {
+          "rotulo": "Por código KaBuM",
+          "texto": "1048783"
+        }
+      ],
+      "referencia": null,
+      "variacao": null,
+      "veredito": {
+        "tipo": "sem_base",
+        "motivo": "Não há referência de mercado cadastrada para este modelo. Vendido por LENOVO, loja oficial da marca, em estoque; o mesmo modelo (ZAFR0953BR) está a R$ 2.067,12 no Pix na Fast Shop.",
+        "base": "KaBuM, 09/12/2026 09:10; sem referência de mercado"
       }
     }
   ],
@@ -1043,18 +1051,18 @@
       "Pelando"
     ],
     "notas": [
-      "Funcionou: a KaBuM abriu pelo terminal (25 listagens de busca e 44 leituras de página de produto entre 09:08 e 09:12, com preço no Pix, parcelamento, estoque e vendedor); a Fast Shop abriu as páginas 155124, 149834, 174797 e 186220 entre 09:10 e 09:11, e a busca do catálogo da loja respondeu.",
-      "Falhou: Magalu e Casas Bahia recusaram a ferramenta de páginas e o curl (403); Americanas, Extra e a loja Samsung não responderam (endereço fora da rede liberada); Promobit e Pelando não trouxeram oferta datada de dezembro de 2026 para as categorias.",
-      "Mudanças desde 07/12/2026: PS5 Digital com Astro Bot e Gran Turismo 7 da KaBuM caiu para R$ 4.461,03 (989702, antes R$ 4.599,00; 934760, antes R$ 5.099,00); o anúncio 939943 passou de Magalu (R$ 4.461,03) para WEBCONTINENTAL MARKETPLACE (R$ 6.499,71); PS5 Pro 2TB (636960) segue sem estoque, agora com R$ 7.990,00; Acer Aspire Go 953007 caiu de R$ 3.704,05 para R$ 3.609,05; Redmi Pad 2 1031596 passou para MM SANTOS DO BRASIL a R$ 2.099,00; Redmi Pad SE Graphite 583600 ficou sem estoque.",
-      "Entraram: Acer Aspire Go 15 NX.JGFAL.005 na Fast Shop (186220), Galaxy Book4 NP750XGK-LG5BR na KaBuM (1078509) e Redmi Pad SE Graphite Gray (874505); saíram pelo limite de 8 por categoria o IdeaPad 1 83QJ0001BO da ESHOP (919629, R$ 3.799,00) e o IdeaPad Slim 3 da LOGIN INFORMATICA (1015231, R$ 3.799,05).",
+      "Funcionou: a KaBuM abriu pelo terminal (26 listagens de busca entre 09:07 e 09:08 e 41 páginas de produto entre 09:08 e 09:10, com preço no Pix, parcelamento, estoque e vendedor); a Fast Shop abriu as páginas 155124, 174797 e 186220 às 09:09 e a busca do catálogo respondeu.",
+      "Falhou: Magalu e Casas Bahia recusaram a ferramenta de páginas e o curl (403); Americanas, Extra e a loja Samsung não responderam (endereço fora da rede liberada); a página 149834 da Fast Shop (Idea Tab ZAFR0959BR) devolveu 404 e o item fica com o preço de 08/12/2026; Promobit e Pelando não trouxeram oferta datada de dezembro de 2026.",
+      "Mudanças desde 08/12/2026: PS5 Slim Digital com Astro's Playroom (1050570) voltou ao estoque a R$ 4.370,07; Acer Aspire Go 953007 caiu de R$ 3.609,05 para R$ 3.419,10; Redmi Pad SE Graphite Gray 874505 ficou sem estoque e saiu da lista; demais preços iguais aos de 08/12/2026.",
+      "Entrou: Lenovo Idea Tab ZAFR0953BR na KaBuM (1048783, LENOVO, R$ 2.349,00), mesmo modelo publicado na Fast Shop a R$ 2.067,12.",
       "Amazon e Mercado Livre só em resumo de busca, sem data ou sem vendedor, mantidos como pistas; o preço da Casas Bahia vem de resumo sem data de captura, e a cobertura mínima não foi atingida em Magalu e Casas Bahia por bloqueio de acesso."
     ],
     "metricas": {
-      "inicio": "2026-12-08T09:07:23-03:00",
-      "fim": "2026-12-08T09:13:58-03:00",
+      "inicio": "2026-12-09T09:07:19-03:00",
+      "fim": "2026-12-09T09:11:12-03:00",
       "buscas": 43,
-      "paginas_abertas": 78,
-      "candidatos": 34,
+      "paginas_abertas": 72,
+      "candidatos": 35,
       "publicadas": 24,
       "por_evidencia": {
         "pagina_produto": 23,
@@ -1062,7 +1070,7 @@
         "busca_loja": 1,
         "agregador": 0
       },
-      "fonte_verificada": 10,
+      "fonte_verificada": 11,
       "acesso": {
         "kabum.com.br": "ok",
         "fastshop.com.br": "ok",
